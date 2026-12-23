@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hamza Malik | Graphic Designer</title>
+<meta name="description" content="Portfolio of Hamza Malik, graphic designer: logos, branding, social media and print design.">
+<link rel="icon" href="assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="logo">HM<span>.</span></a>
+  <button id="menu" aria-label="Menu" aria-expanded="false">&#9776;</button>
+  <nav id="links">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#resume">Resume</a>
+    <a href="#work">Portfolio</a><a href="#services">Services</a><a href="#contact">Contact</a>
+    <button id="theme" aria-label="Change theme">&#9680;</button>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div>
+    <p class="tag">&#9679; Available for freelance</p>
+    <h1>Hamza <em>Malik</em></h1>
+    <h2>I'm a <span id="typed">Graphic Designer</span></h2>
+    <p class="lead">I design logos, brand identities and visuals that make businesses look their best.</p>
+    <a class="btn" href="#work">View My Work</a>
+    <a class="btn ghost" data-wa href="#contact">Hire Me on WhatsApp</a>
+  </div>
+  <div class="photo"><img src="assets/profile.svg" alt="Hamza Malik"></div>
+</section>
+
+<section id="about">
+  <h3>About Me</h3>
+  <div class="two">
+    <p>Hello, I am Hamza Malik, a graphic designer focused on clean, creative and purposeful design. From a first sketch to the final file, I work closely with clients to turn ideas into visuals people remember.</p>
+    <ul class="info">
+      <li><b>City</b><span>Your City, Pakistan</span></li>
+      <li><b>Phone</b><span data-phone></span></li>
+      <li><b>Email</b><span data-email></span></li>
+      <li><b>Freelance</b><span>Available</span></li>
+    </ul>
+  </div>
+  <a class="btn" href="assets/Hamza-Malik-CV.pdf" download>Download CV</a>
+</section>
+
+<section id="skills">
+  <h3>Skills</h3>
+  <div class="two">
+    <div class="skill" data-v="90"><p>Adobe Photoshop</p></div>
+    <div class="skill" data-v="90"><p>Adobe Illustrator</p></div>
+    <div class="skill" data-v="80"><p>Adobe InDesign</p></div>
+    <div class="skill" data-v="75"><p>Figma</p></div>
+    <div class="skill" data-v="70"><p>Premiere Pro</p></div>
+    <div class="skill" data-v="70"><p>After Effects</p></div>
+  </div>
+</section>
+
+<section id="resume">
+  <h3>Resume</h3>
+  <div class="two">
+    <article class="card"><small>20XX - 20XX</small><h4>Your Degree / Course</h4><p>University or Institute name</p></article>
+    <article class="card"><small>20XX - Present</small><h4>Graphic Designer</h4><p>Company name. Write your main duties and achievements here.</p></article>
+  </div>
+</section>
+
+<section id="work">
+  <h3>Portfolio</h3>
+  <div class="filters">
+    <button class="on" data-f="all">All</button><button data-f="logo">Logos</button>
+    <button data-f="brand">Branding</button><button data-f="social">Social Media</button>
+  </div>
+  <div class="grid" id="grid">
+    <figure data-c="logo"><img src="assets/work1.svg" alt="Logo project 1"><figcaption>Logo Project 1</figcaption></figure>
+    <figure data-c="brand"><img src="assets/work2.svg" alt="Branding project 1"><figcaption>Branding Project 1</figcaption></figure>
+    <figure data-c="social"><img src="assets/work3.svg" alt="Social media project 1"><figcaption>Social Post 1</figcaption></figure>
+    <figure data-c="logo"><img src="assets/work4.svg" alt="Logo project 2"><figcaption>Logo Project 2</figcaption></figure>
+    <figure data-c="brand"><img src="assets/work5.svg" alt="Branding project 2"><figcaption>Branding Project 2</figcaption></figure>
+    <figure data-c="social"><img src="assets/work6.svg" alt="Social media project 2"><figcaption>Social Post 2</figcaption></figure>
+  </div>
+</section>
+
+<section id="services">
+  <h3>Services</h3>
+  <div class="grid">
+    <article class="card"><h4>Logo Design</h4><p>Wordmarks, lettermarks, emblems and mascot logos.</p></article>
+    <article class="card"><h4>Brand Identity</h4><p>Colors, fonts, guidelines and stationery.</p></article>
+    <article class="card"><h4>Social Media</h4><p>Posts, stories, thumbnails and ad creatives.</p></article>
+    <article class="card"><h4>Print Design</h4><p>Flyers, brochures, banners and business cards.</p></article>
+    <article class="card"><h4>UI Design</h4><p>Clean website and app screens.</p></article>
+    <article class="card"><h4>Motion Graphics</h4><p>Intros, outros and logo animations.</p></article>
+  </div>
+</section>
+
+<section id="contact">
+  <h3>Let's Work Together</h3>
+  <div class="two">
+    <div>
+      <p>Tell me about your project. The form opens WhatsApp with your message ready to send.</p>
+      <p><b data-phone></b><br><b data-email></b></p>
+      <p class="social"><a data-s="facebook">Facebook</a><a data-s="instagram">Instagram</a><a data-s="behance">Behance</a><a data-s="linkedin">LinkedIn</a></p>
+    </div>
+    <form id="form">
+      <input name="n" placeholder="Your name" aria-label="Your name" required>
+      <input name="s" placeholder="Subject" aria-label="Subject" required>
+      <textarea name="m" rows="5" placeholder="Your message" aria-label="Your message" required></textarea>
+      <button class="btn">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>&copy; <span id="year"></span> Hamza Malik. All rights reserved.</footer>
+
+<dialog id="box"><button aria-label="Close">&times;</button><img alt=""></dialog>
+<a class="float" data-wa href="#contact" aria-label="WhatsApp">&#9990;</a>
+<script src="script.js"></script>
+</body>
+</html>
