@@ -219,3 +219,11 @@ input,textarea,.order-form select{background:#082f3b!important;color:#fffaf0!imp
 .hero-name{position:relative;isolation:isolate}
 .hero-name::before{content:"";position:absolute;z-index:-1;left:-20px;top:8%;width:min(360px,90%);height:90%;background:url("images/Bearded%20Man%20in%20Traditional%20Attire%20(1).png") center/contain no-repeat;filter:blur(24px);opacity:.19;pointer-events:none}
 .brand-mark{position:relative;z-index:1;filter:drop-shadow(0 0 13px rgba(214,173,82,.42))}
+
+
+/* Strong visible blurred portrait silhouette behind header name and profile photo */
+.logo{position:relative!important;isolation:isolate!important;overflow:visible!important}
+.logo::after{content:"";position:absolute!important;z-index:0!important;left:42px!important;top:50%!important;width:92px!important;height:72px!important;transform:translate(-50%,-50%)!important;background-image:url("images/Bearded%20Man%20in%20Traditional%20Attire%20(1).png")!important;background-position:center!important;background-size:contain!important;background-repeat:no-repeat!important;filter:blur(13px)!important;opacity:.72!important;pointer-events:none!important}
+.logo .brand-mark,.logo .nav-brand-name{position:relative!important;z-index:2!important}
+.hero-name{position:relative!important;isolation:isolate!important}
+.hero-name::before{content:"";position:absolute;z-index:-1;left:0;top:-35px;width:300px;height:150px;background-image:url("images/Bearded%20Man%20in%20Traditional%20Attire%20(1).png");background-size:contain;background-position:center;background-repeat:no-repeat;filter:blur(18px);opacity:.32;pointer-events:none}
