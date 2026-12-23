@@ -111,6 +111,36 @@
 </section>
 </main>
 
+<section id="order">
+  <h3>Your Order</h3>
+  <p class="order-intro">Order your flex, sign board or sticker. Select the order type and enter the required size in feet.</p>
+  <form id="orderForm" class="order-form">
+    <label for="orderType">Order Type</label>
+    <select id="orderType" name="type" required>
+      <option value="" disabled selected>Select what you want to order</option>
+      <option>China Flex</option>
+      <option>Star Flex</option>
+      <option>One Vision</option>
+      <option>Back Light</option>
+      <option>Front Light</option>
+      <option>Vinyl Sticker</option>
+      <option>3D Sign Board</option>
+    </select>
+    <label>Order Size (in feet)</label>
+    <div class="size-fields">
+      <div><label for="orderLength">Length (Feet)</label><input id="orderLength" name="length" type="number" min="0.1" step="0.1" placeholder="Enter length" required></div>
+      <div><label for="orderWidth">Width (Feet)</label><input id="orderWidth" name="width" type="number" min="0.1" step="0.1" placeholder="Enter width" required></div>
+    </div>
+    <label for="orderName">Your Name</label>
+    <input id="orderName" name="name" placeholder="Enter your name" required>
+    <label for="orderPhone">Phone Number</label>
+    <input id="orderPhone" name="phone" type="tel" placeholder="Enter your phone number" required>
+    <label for="orderNotes">Additional Details (Optional)</label>
+    <textarea id="orderNotes" name="notes" rows="4" placeholder="Any design, color or other instructions?"></textarea>
+    <button class="btn" type="submit">Place Order on WhatsApp</button>
+  </form>
+</section>
+
 <footer>&copy; <span id="year"></span> Hamza Malik. All rights reserved.</footer>
 
 <dialog id="box"><button aria-label="Close">&times;</button><img alt=""></dialog>
