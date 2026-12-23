@@ -137,10 +137,14 @@
       <option>T-Shirt Printing</option>
       <option>Award Shields</option>
     </select>
-    <label>Order Size (in feet)</label>
+    <div id="orderRate" class="order-rate" aria-live="polite">
+      <strong>Item Rates</strong>
+      <p>Select an order type to see its rate here.</p>
+    </div>
+    <label>Order Size (in feet, if applicable)</label>
     <div class="size-fields">
-      <div><label for="orderLength">Length (Feet)</label><input id="orderLength" name="length" type="number" min="0.1" step="0.1" placeholder="Enter length" required></div>
-      <div><label for="orderWidth">Width (Feet)</label><input id="orderWidth" name="width" type="number" min="0.1" step="0.1" placeholder="Enter width" required></div>
+      <div><label for="orderLength">Length (Feet)</label><input id="orderLength" name="length" type="number" min="0.1" step="0.1" placeholder="Enter length"></div>
+      <div><label for="orderWidth">Width (Feet)</label><input id="orderWidth" name="width" type="number" min="0.1" step="0.1" placeholder="Enter width"></div>
     </div>
     <label for="orderName">Your Name</label>
     <input id="orderName" name="name" placeholder="Enter your name" required>
