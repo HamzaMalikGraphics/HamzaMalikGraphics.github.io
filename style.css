@@ -188,3 +188,11 @@ footer{border-color:#d6ad5244;color:#d1d9d5}
 .skill .bar{background:#164f58}
 .skill .bar i{background:linear-gradient(90deg,#a77a20,#f0d58b,#d6ad52)}
 @media(max-width:800px){nav{background:#082f3b;box-shadow:0 12px 24px #001c2440}.nav-brand-name{color:#fffaf0}}
+
+
+/* Switch overall portfolio background to black while keeping teal cards and gold/white text */
+:root{--bg:#050505}
+body{background:#050505;color:#fffaf0}
+.nav{background:rgba(5,5,5,.96)}
+input,textarea,.order-form select{background:#080808}
+@media(max-width:800px){nav{background:#050505}}
