@@ -70,3 +70,8 @@ dialog button{display:block;margin-left:auto;background:none;border:0;color:#fff
 .size-fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .size-fields input{margin-bottom:18px}
 @media(max-width:600px){.order-form{padding:18px}.size-fields{grid-template-columns:1fr;gap:0}}
+
+
+.order-rate{max-width:720px;margin:0 0 22px;padding:16px 18px;border:1px solid #d6a84d66;border-left:4px solid #d6a84d;border-radius:12px;background:linear-gradient(120deg,#d6a84d14,transparent);color:var(--text)}
+.order-rate strong{display:block;color:#d6a84d;margin-bottom:5px}
+.order-rate p{margin:0;color:var(--mute);line-height:1.7}
