@@ -132,6 +132,8 @@ $("#orderForm").onsubmit = e => {
     "Width: " + (d.get("width") || "Not specified") + " feet",
     "Total Square Feet: " + (info?.kind === "area" ? (length * width).toFixed(2) + " sq. ft." : "Not applicable"),
     "Estimated Bill: " + (info?.kind === "area" ? "Rs " + (length * width * info.rate).toLocaleString("en-PK") : "As per listed rate / quotation"),
+    "Payment Preference: " + d.get("payment"),
+    "Upaisa Account / Wallet: 0332-6967635",
     "Customer Name: " + d.get("name"),
     "Phone Number: " + d.get("phone"),
     "Additional Details: " + (d.get("notes") || "None")
