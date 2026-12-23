@@ -147,3 +147,44 @@ footer{border-color:#d8c28a55;color:#756b5d}
 .float{box-shadow:0 8px 24px #25d36640}
 @media(max-width:800px){nav{background:#fffdf8;box-shadow:0 12px 24px #8b6a1c15}.nav-brand-name{font-size:.85rem}}
 @media(prefers-reduced-motion:reduce){.hero-name,.hero-name em{animation:none}*{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Dark blue-green background with premium gold and white typography */
+:root{
+  --bg:#082f3b;
+  --card:#0d414b;
+  --text:#fffaf0;
+  --mute:#d1d9d5;
+  --a:#d6ad52;
+  --b:#f0d58b;
+}
+body{background:var(--bg);color:#fffaf0}
+.nav{background:rgba(8,47,59,.96);border-bottom:1px solid #d6ad5266;box-shadow:0 5px 24px #001c2440}
+.nav-brand-name,h1,h2,h3,h4{color:#fffaf0}
+.nav-brand-name em,.logo span,em{color:#e2bd62}
+nav a{color:#fffaf0}
+nav a:hover{color:#e2bd62}
+.hero-name span{color:#fffaf0}
+.hero-name em{background:linear-gradient(110deg,#a77a20 0%,#d6ad52 25%,#fff0b8 45%,#e2bd62 68%,#9a6b17 100%);background-size:220% auto;background-clip:text;-webkit-background-clip:text;color:transparent}
+#typed,.tag{color:#e2bd62}
+h3:after{background:linear-gradient(90deg,#a77a20,#f0d58b,#d6ad52)}
+.btn{background:linear-gradient(120deg,#a77a20,#d6ad52 50%,#f0d58b);color:#082f3b;border-color:#d6ad52}
+.ghost{background:transparent;border-color:#d6ad52;color:#f0d58b}
+.photo{background:linear-gradient(135deg,#a77a20,#f0d58b,#d6ad52);box-shadow:0 18px 45px #001c2440}
+.card,.order-form{background:#0d414b;border-color:#d6ad5244;box-shadow:0 8px 24px #001c2428}
+.card:hover{border-color:#d6ad52;box-shadow:0 12px 30px #001c2440}
+.card p,.lead,.order-intro,.concept-note{color:#d1d9d5}
+.filters button{border-color:#d6ad5288;color:#fffaf0}
+.filters .on{background:#d6ad52;border-color:#d6ad52;color:#082f3b}
+input,textarea,.order-form select{background:#082f3b;color:#fffaf0;border-color:#d6ad5288}
+input::placeholder,textarea::placeholder{color:#b8c8c6}
+.order-rate{background:#0d414b;border-color:#d6ad52;color:#fffaf0}
+.order-rate strong,.bill-total strong{color:#f0d58b}
+.bill-row span,.bill-hint{color:#d1d9d5}
+.service-gallery figure{background:#082f3b;border-color:#d6ad5266}
+.service-gallery figcaption{background:#061f29;color:#f0d58b}
+footer{border-color:#d6ad5244;color:#d1d9d5}
+#theme,#menu{color:#fffaf0}
+.skill .bar{background:#164f58}
+.skill .bar i{background:linear-gradient(90deg,#a77a20,#f0d58b,#d6ad52)}
+@media(max-width:800px){nav{background:#082f3b;box-shadow:0 12px 24px #001c2440}.nav-brand-name{color:#fffaf0}}
