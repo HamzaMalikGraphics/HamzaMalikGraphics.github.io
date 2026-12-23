@@ -62,6 +62,22 @@ $$("#grid figure").forEach(f => f.onclick = () => {
 });
 $("#box button").onclick = () => $("#box").close();
 
+// Customer order form -> WhatsApp
+$("#orderForm").onsubmit = e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  const msg = [
+    "NEW CUSTOMER ORDER",
+    "Order Type: " + d.get("type"),
+    "Length: " + d.get("length") + " feet",
+    "Width: " + d.get("width") + " feet",
+    "Customer Name: " + d.get("name"),
+    "Phone Number: " + d.get("phone"),
+    "Additional Details: " + (d.get("notes") || "None")
+  ].join("\\n");
+  window.open("https://wa.me/" + INFO.whatsapp + "?text=" + encodeURIComponent(msg), "_blank");
+};
+
 // Contact form -> WhatsApp
 $("#form").onsubmit = e => {
   e.preventDefault();
