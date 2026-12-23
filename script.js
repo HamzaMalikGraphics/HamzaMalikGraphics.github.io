@@ -1,8 +1,8 @@
 // ===== APNI DETAILS YAHAN BADLEN =====
 const INFO = {
-  whatsapp: "923000000000",            // country code ke sath, bina + ke
-  phone: "+92 300 0000000",
-  email: "yourname@example.com",
+  whatsapp: "923264870240",            // country code ke sath, bina + ke
+  phone: "0326-4870240",
+  email: "mhamzamalik82@gmail.com",
   facebook: "https://facebook.com/",
   instagram: "https://instagram.com/",
   behance: "https://behance.net/",
