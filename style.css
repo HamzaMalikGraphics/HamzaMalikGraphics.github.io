@@ -75,3 +75,15 @@ dialog button{display:block;margin-left:auto;background:none;border:0;color:#fff
 .order-rate{max-width:720px;margin:0 0 22px;padding:16px 18px;border:1px solid #d6a84d66;border-left:4px solid #d6a84d;border-radius:12px;background:linear-gradient(120deg,#d6a84d14,transparent);color:var(--text)}
 .order-rate strong{display:block;color:#d6a84d;margin-bottom:5px}
 .order-rate p{margin:0;color:var(--mute);line-height:1.7}
+
+
+/* Live square-foot bill */
+.order-rate{background:var(--card);border:1px solid #d6a84d88;box-shadow:0 8px 24px #0002}
+.order-rate>strong{font-size:1rem;letter-spacing:.06em}
+.bill-row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid #8883}
+.bill-row span{color:var(--mute)}
+.bill-row b{text-align:right}
+.bill-total{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:15px;margin-top:6px}
+.bill-total span{font-weight:700}
+.bill-total strong{font-size:1.35rem;color:#d6a84d}
+.bill-hint{margin-top:12px;color:var(--mute)}
