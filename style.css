@@ -196,3 +196,18 @@ body{background:#050505;color:#fffaf0}
 .nav{background:rgba(5,5,5,.96)}
 input,textarea,.order-form select{background:#080808}
 @media(max-width:800px){nav{background:#050505}}
+
+
+/* Final enforced dark blue-green theme (remove the previous black override) */
+:root{--bg:#082f3b!important;--card:#0d414b!important;--text:#fffaf0!important;--mute:#d1d9d5!important}
+:root.light{--bg:#082f3b!important;--card:#0d414b!important;--text:#fffaf0!important;--mute:#d1d9d5!important}
+html,body{background:#082f3b!important;color:#fffaf0!important}
+body{background-color:#082f3b!important}
+.nav{background:rgba(8,47,59,.97)!important}
+section{background:transparent!important}
+.card,.order-form,.order-rate{background:#0d414b!important;color:#fffaf0!important}
+input,textarea,.order-form select{background:#082f3b!important;color:#fffaf0!important;border-color:#d6ad5288!important}
+#paymentMethod{border:2px solid #d6ad52!important;font-weight:700}
+.payment-box{border:2px solid #d6ad52!important;padding:20px!important;margin:0 0 18px!important}
+.payment-number{display:inline-block;font-size:1.3rem;color:#f0d58b;letter-spacing:.04em}
+@media(max-width:800px){nav{background:#082f3b!important}}
