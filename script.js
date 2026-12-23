@@ -85,21 +85,28 @@ function updateOrderRate() {
   orderLength.required = isArea;
   orderWidth.required = isArea;
   if (!info) {
-    orderRate.innerHTML = "<strong>Item Rates</strong><p>Select an order type to see its rate here.</p>";
+    orderRate.innerHTML = "<strong>Order Bill / Price Estimate</strong><p>Select an order type to calculate its bill.</p>";
     return;
   }
-  let detail = info.label;
   if (isArea) {
     const length = Number(orderLength.value);
     const width = Number(orderWidth.value);
+    let rows = `<div class="bill-row"><span>Item</span><b>${orderType.value}</b></div>
+      <div class="bill-row"><span>Rate</span><b>Rs ${info.rate.toLocaleString("en-PK")} / sq. ft.</b></div>`;
     if (length > 0 && width > 0) {
       const area = length * width;
-      detail += `<br>Area: ${area.toFixed(2)} sq ft — Estimated total: Rs ${(area * info.rate).toLocaleString("en-PK")}`;
+      const total = area * info.rate;
+      rows += `<div class="bill-row"><span>Length</span><b>${length} ft</b></div>
+        <div class="bill-row"><span>Width</span><b>${width} ft</b></div>
+        <div class="bill-row"><span>Total Area</span><b>${area.toFixed(2)} sq. ft.</b></div>
+        <div class="bill-total"><span>Estimated Bill</span><strong>Rs ${total.toLocaleString("en-PK", {maximumFractionDigits:2})}</strong></div>`;
     } else {
-      detail += "<br>Enter length and width in feet to calculate the estimated total.";
+      rows += '<p class="bill-hint">Enter length and width above to calculate square feet and your total bill.</p>';
     }
+    orderRate.innerHTML = '<strong>YOUR FLEX BILL</strong>' + rows;
+  } else {
+    orderRate.innerHTML = '<strong>Rate Information</strong><p>' + info.label + '</p>';
   }
-  orderRate.innerHTML = "<strong>Rate</strong><p>" + detail + "</p>";
 }
 orderType.addEventListener("change", updateOrderRate);
 orderLength.addEventListener("input", updateOrderRate);
@@ -123,7 +130,8 @@ $("#orderForm").onsubmit = e => {
     "Rate: " + (info?.label || "Please confirm rate"),
     "Length: " + (d.get("length") || "Not specified") + " feet",
     "Width: " + (d.get("width") || "Not specified") + " feet",
-    "Estimated Total: " + (info?.kind === "area" ? "Rs " + (length * width * info.rate).toLocaleString("en-PK") : "As per listed rate / quotation"),
+    "Total Square Feet: " + (info?.kind === "area" ? (length * width).toFixed(2) + " sq. ft." : "Not applicable"),
+    "Estimated Bill: " + (info?.kind === "area" ? "Rs " + (length * width * info.rate).toLocaleString("en-PK") : "As per listed rate / quotation"),
     "Customer Name: " + d.get("name"),
     "Phone Number: " + d.get("phone"),
     "Additional Details: " + (d.get("notes") || "None")
