@@ -211,3 +211,11 @@ input,textarea,.order-form select{background:#082f3b!important;color:#fffaf0!imp
 .payment-box{border:2px solid #d6ad52!important;padding:20px!important;margin:0 0 18px!important}
 .payment-number{display:inline-block;font-size:1.3rem;color:#f0d58b;letter-spacing:.04em}
 @media(max-width:800px){nav{background:#082f3b!important}}
+
+
+/* Soft blurred profile-photo drop shadow behind the name and header portrait */
+.logo-photo-glow{position:relative;isolation:isolate}
+.logo-photo-glow::before{content:"";position:absolute;z-index:-1;left:8px;top:50%;width:72px;height:58px;transform:translateY(-50%);background:url("images/Bearded%20Man%20in%20Traditional%20Attire%20(1).png") center/cover no-repeat;filter:blur(16px);opacity:.58;border-radius:50%;pointer-events:none}
+.hero-name{position:relative;isolation:isolate}
+.hero-name::before{content:"";position:absolute;z-index:-1;left:-20px;top:8%;width:min(360px,90%);height:90%;background:url("images/Bearded%20Man%20in%20Traditional%20Attire%20(1).png") center/contain no-repeat;filter:blur(24px);opacity:.19;pointer-events:none}
+.brand-mark{position:relative;z-index:1;filter:drop-shadow(0 0 13px rgba(214,173,82,.42))}
