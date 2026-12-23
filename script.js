@@ -62,20 +62,73 @@ $$("#grid figure").forEach(f => f.onclick = () => {
 });
 $("#box button").onclick = () => $("#box").close();
 
-// Customer order form -> WhatsApp
+// Customer order pricing and WhatsApp order form
+const ORDER_RATES = {
+  "China Flex": { kind: "area", rate: 28, label: "Rs 28 per square foot" },
+  "Star Flex": { kind: "area", rate: 55, label: "Rs 55 per square foot" },
+  "One Vision": { kind: "area", rate: 95, label: "Rs 95 per square foot" },
+  "Vinyl Sticker": { kind: "area", rate: 95, label: "Rs 95 per square foot" },
+  "Stickers": { kind: "fixed", label: "Rs 1,500 per 1,000 pieces (visiting-card size)" },
+  "Wedding Cards": { kind: "quote", label: "Rate with sample — share a sample to receive a quotation" },
+  "Visiting Card": { kind: "options", label: "Shine Visiting Card: Rs 1,500 / 1,000 pcs; UV Cone Gool Visiting Card: Rs 2,500 / 1,000 pcs" },
+  "Bill Book": { kind: "fixed", label: "Rs 2,500 per 10 books" },
+  "Letter Pad": { kind: "fixed", label: "Rs 2,500 per 5 books (A4 size)" },
+  "Single Colour Brochure": { kind: "fixed", label: "Rs 2,500 per 1,000 pcs" }
+};
+const orderType = $("#orderType");
+const orderRate = $("#orderRate");
+const orderLength = $("#orderLength");
+const orderWidth = $("#orderWidth");
+function updateOrderRate() {
+  const info = ORDER_RATES[orderType.value];
+  const isArea = info?.kind === "area";
+  orderLength.required = isArea;
+  orderWidth.required = isArea;
+  if (!info) {
+    orderRate.innerHTML = "<strong>Item Rates</strong><p>Select an order type to see its rate here.</p>";
+    return;
+  }
+  let detail = info.label;
+  if (isArea) {
+    const length = Number(orderLength.value);
+    const width = Number(orderWidth.value);
+    if (length > 0 && width > 0) {
+      const area = length * width;
+      detail += `<br>Area: ${area.toFixed(2)} sq ft — Estimated total: Rs ${(area * info.rate).toLocaleString("en-PK")}`;
+    } else {
+      detail += "<br>Enter length and width in feet to calculate the estimated total.";
+    }
+  }
+  orderRate.innerHTML = "<strong>Rate</strong><p>" + detail + "</p>";
+}
+orderType.addEventListener("change", updateOrderRate);
+orderLength.addEventListener("input", updateOrderRate);
+orderWidth.addEventListener("input", updateOrderRate);
+
 $("#orderForm").onsubmit = e => {
   e.preventDefault();
   const d = new FormData(e.target);
-  const msg = [
+  const type = d.get("type");
+  const info = ORDER_RATES[type];
+  const length = Number(d.get("length"));
+  const width = Number(d.get("width"));
+  if (info?.kind === "area" && (!(length > 0) || !(width > 0))) {
+    orderLength.reportValidity();
+    orderWidth.reportValidity();
+    return;
+  }
+  const details = [
     "NEW CUSTOMER ORDER",
-    "Order Type: " + d.get("type"),
-    "Length: " + d.get("length") + " feet",
-    "Width: " + d.get("width") + " feet",
+    "Order Type: " + type,
+    "Rate: " + (info?.label || "Please confirm rate"),
+    "Length: " + (d.get("length") || "Not specified") + " feet",
+    "Width: " + (d.get("width") || "Not specified") + " feet",
+    "Estimated Total: " + (info?.kind === "area" ? "Rs " + (length * width * info.rate).toLocaleString("en-PK") : "As per listed rate / quotation"),
     "Customer Name: " + d.get("name"),
     "Phone Number: " + d.get("phone"),
     "Additional Details: " + (d.get("notes") || "None")
-  ].join("\\n");
-  window.open("https://wa.me/" + INFO.whatsapp + "?text=" + encodeURIComponent(msg), "_blank");
+  ];
+  window.open("https://wa.me/" + INFO.whatsapp + "?text=" + encodeURIComponent(details.join("\n")), "_blank");
 };
 
 // Contact form -> WhatsApp
