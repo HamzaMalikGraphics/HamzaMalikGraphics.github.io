@@ -62,7 +62,7 @@ $$("#grid figure").forEach(f => f.onclick = () => {
 });
 $("#box button").onclick = () => $("#box").close();
 
-// Customer order pricing and WhatsApp order form
+// Payment screenshot preview (static GitHub Pages cannot attach files directly to WhatsApp)\nconst paymentProof = $("#paymentProof");\npaymentProof.addEventListener("change", () => {\n  const file = paymentProof.files[0];\n  const preview = $("#paymentPreview");\n  if (!file) { preview.hidden = true; return; }\n  $("#paymentPreviewImage").src = URL.createObjectURL(file);\n  $("#paymentPreviewName").textContent = file.name;\n  preview.hidden = false;\n});\n\n// Customer order pricing and WhatsApp order form
 const ORDER_RATES = {
   "China Flex": { kind: "area", rate: 28, label: "Rs 28 per square foot" },
   "Star Flex": { kind: "area", rate: 55, label: "Rs 55 per square foot" },
@@ -136,7 +136,7 @@ $("#orderForm").onsubmit = e => {
     "Upaisa Account / Wallet: 0332-6967635",
     "Customer Name: " + d.get("name"),
     "Phone Number: " + d.get("phone"),
-    "Additional Details: " + (d.get("notes") || "None")
+    "Payment Screenshot: " + (paymentProof.files.length ? paymentProof.files[0].name + " selected — PLEASE ATTACH THIS IMAGE IN WHATSAPP BEFORE SENDING" : "Not uploaded"),\n    "Additional Details: " + (d.get("notes") || "None")
   ];
   window.open("https://wa.me/" + INFO.whatsapp + "?text=" + encodeURIComponent(details.join("\n")), "_blank");
 };
