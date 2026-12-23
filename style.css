@@ -87,3 +87,14 @@ dialog button{display:block;margin-left:auto;background:none;border:0;color:#fff
 .bill-total span{font-weight:700}
 .bill-total strong{font-size:1.35rem;color:#d6a84d}
 .bill-hint{margin-top:12px;color:var(--mute)}
+
+
+/* Logo and brand identity sample galleries */
+.service-card{min-width:0}
+.service-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.service-gallery figure{border:1px solid #d6a84d55;border-radius:10px;overflow:hidden;background:#111}
+.service-gallery figure img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .3s}
+.service-gallery figure:hover img{transform:scale(1.05)}
+.service-gallery figcaption{position:static;padding:7px 5px;font-size:.72rem;text-align:center;background:#101016;color:#f3d58b}
+.concept-note{margin-top:18px;color:var(--mute);font-size:.85rem}
+@media(max-width:520px){.service-gallery{gap:7px}.service-gallery figcaption{font-size:.62rem;padding:6px 3px}}
