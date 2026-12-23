@@ -98,3 +98,52 @@ dialog button{display:block;margin-left:auto;background:none;border:0;color:#fff
 .service-gallery figcaption{position:static;padding:7px 5px;font-size:.72rem;text-align:center;background:#101016;color:#f3d58b}
 .concept-note{margin-top:18px;color:var(--mute);font-size:.85rem}
 @media(max-width:520px){.service-gallery{gap:7px}.service-gallery figcaption{font-size:.62rem;padding:6px 3px}}
+
+
+/* Updated premium white and gold portfolio theme */
+:root{
+  --bg:#fffdf8;
+  --card:#ffffff;
+  --text:#211b12;
+  --mute:#756b5d;
+  --a:#b88928;
+  --b:#e0bd68;
+}
+body{background:var(--bg);color:var(--text)}
+.nav{background:rgba(255,253,248,.94);backdrop-filter:blur(14px);border-bottom:1px solid #d6b76a66;box-shadow:0 4px 24px #9b77200d}
+nav a{font-weight:600;transition:color .25s,transform .25s}
+nav a:hover{color:#a87a1e;transform:translateY(-2px)}
+.logo{gap:12px;line-height:1.1}
+.nav-brand-name{font-size:1.05rem;font-weight:700;letter-spacing:.07em;color:#241e14;white-space:nowrap}
+.nav-brand-name em{color:#b88928}
+h1,h2,h3,h4{color:#211b12}
+h3:after{background:linear-gradient(90deg,#9c6d16,#f1d58b,#b88928);width:85px;height:4px;border-radius:8px}
+.hero-name{font-size:clamp(3.4rem,9vw,7rem);letter-spacing:-.055em;animation:nameReveal 1.15s cubic-bezier(.2,.7,.2,1) both}
+.hero-name span{color:#211b12}
+.hero-name em{background:linear-gradient(110deg,#936513 0%,#d2a544 25%,#f3df9f 45%,#b88928 68%,#8b6115 100%);background-size:220% auto;background-clip:text;-webkit-background-clip:text;color:transparent;animation:goldShimmer 5s ease-in-out infinite}
+@keyframes nameReveal{from{opacity:0;transform:translateY(24px) scale(.97);filter:blur(5px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+@keyframes goldShimmer{0%,100%{background-position:0% center}50%{background-position:100% center}}
+#typed{color:#a77a20;border-right:2px solid #c39a3d}
+.tag{color:#9a741f}
+.btn{background:linear-gradient(120deg,#9b6e17,#d5ad50 50%,#f0d990);color:#211b12;box-shadow:0 8px 22px #b8892828;border:1px solid #cba653}
+.btn:hover{box-shadow:0 12px 28px #b8892840}
+.ghost{background:transparent;border-color:#b88928;color:#7e5b18}
+.photo{background:linear-gradient(135deg,#a87a1e,#f0d990,#b88928);box-shadow:0 18px 45px #b8892824}
+.card{background:#fff;border:1px solid #d8c28a55;box-shadow:0 8px 24px #8b6a1c0b}
+.card:hover{border-color:#c6a04d;box-shadow:0 12px 30px #b8892818}
+.filters button{border-color:#c9b47c;color:#51432a}
+.filters .on{background:#b88928;border-color:#b88928;color:#fff}
+.order-form{background:#fff;border-color:#d8c28a}
+.order-form select{background:#fff;border-color:#d8c28a;color:#211b12}
+input,textarea{background:#fff;color:#211b12;border-color:#d8c28a}
+.order-rate{background:#fffdf7;border-color:#d6a84d88}
+.order-rate strong,.bill-total strong{color:#a77a20}
+.service-gallery figure{background:#fff;border-color:#d6a84d66}
+.service-gallery figcaption{background:#2a2114;color:#f4d78b}
+footer{border-color:#d8c28a55;color:#756b5d}
+#theme,#menu{color:#211b12}
+.skill .bar{background:#f0e8d5}
+.skill .bar i{background:linear-gradient(90deg,#a77a20,#e6c56f,#b88928)}
+.float{box-shadow:0 8px 24px #25d36640}
+@media(max-width:800px){nav{background:#fffdf8;box-shadow:0 12px 24px #8b6a1c15}.nav-brand-name{font-size:.85rem}}
+@media(prefers-reduced-motion:reduce){.hero-name,.hero-name em{animation:none}*{scroll-behavior:auto!important;transition:none!important}}
