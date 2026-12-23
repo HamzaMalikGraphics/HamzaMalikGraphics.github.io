@@ -155,6 +155,10 @@
     <input id="orderName" name="name" placeholder="Enter your name" required>
     <label for="orderPhone">Phone Number</label>
     <input id="orderPhone" name="phone" type="tel" placeholder="Enter your phone number" required>
+    <label for="paymentProof">Payment Transaction Screenshot (Upload Image)</label>
+    <input id="paymentProof" name="paymentProof" type="file" accept="image/*" aria-describedby="paymentProofHelp">
+    <small id="paymentProofHelp">Payment karne ke baad transaction ki screenshot select karein. WhatsApp khulne par yeh image manually attach karke send karein.</small>
+    <div id="paymentPreview" class="payment-preview" hidden><img id="paymentPreviewImage" alt="Selected payment screenshot preview"><span id="paymentPreviewName"></span></div>
     <label for="orderNotes">Additional Details (Optional)</label>
     <textarea id="orderNotes" name="notes" rows="4" placeholder="Any design, color or other instructions?"></textarea>
     <button class="btn" type="submit">Place Order on WhatsApp</button>
