@@ -245,3 +245,17 @@ input,textarea,.order-form select{background:#082f3b!important;color:#fffaf0!imp
 .resume-role-icon{display:inline-grid;place-items:center;width:27px;height:27px;margin-right:8px;border-radius:8px;background:#d6ad5220;border:1px solid #d6ad5288;color:#f0d58b;font-size:.95rem;vertical-align:middle}
 .resume-entry h4{display:flex;align-items:center;gap:2px}
 .skill-icon{outline:1px solid #d6ad5266;outline-offset:2px}
+
+
+/* Hanging slow-swing Grand Opening announcement banner */
+.grand-opening-banner{max-width:900px;margin:105px auto 0;padding:12px 6%;display:flex;justify-content:center;perspective:900px}
+.grand-opening-swing{position:relative;transform-origin:50% 0;animation:openingSwing 5.8s ease-in-out infinite;display:flex;flex-direction:column;align-items:center;gap:7px;padding:25px 45px 23px;min-width:min(560px,100%);text-align:center;border:2px solid #d6ad52;border-radius:18px;background:radial-gradient(ellipse at top,#155260,#082f3b 72%);box-shadow:0 12px 30px #00151d80,inset 0 0 25px #d6ad5218;color:#fffaf0}
+.grand-opening-swing:before{content:"";position:absolute;top:-106px;left:50%;height:106px;width:3px;background:linear-gradient(#d6ad52,#f0d58b);box-shadow:0 0 7px #d6ad52;transform:translateX(-50%)}
+.grand-opening-swing:after{content:"";position:absolute;top:-10px;left:50%;width:18px;height:18px;border:3px solid #f0d58b;border-radius:50%;background:#082f3b;transform:translateX(-50%)}
+.opening-crown{font-size:1.8rem;color:#f0d58b;letter-spacing:.3em;text-shadow:0 0 12px #d6ad52}
+.grand-opening-swing strong{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.7rem,5vw,3.6rem);line-height:1.1;letter-spacing:.08em;background:linear-gradient(110deg,#a77a20,#f0d58b,#fff0b8,#d6ad52);background-clip:text;-webkit-background-clip:text;color:transparent;text-shadow:0 3px 12px #d6ad5220}
+.opening-date{font-size:clamp(1.1rem,3vw,1.8rem);font-weight:700;color:#fffaf0}
+.opening-ribbon{font-size:.72rem;letter-spacing:.16em;color:#d1d9d5;border-top:1px solid #d6ad5277;padding-top:8px}
+@keyframes openingSwing{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@media(max-width:600px){.grand-opening-banner{margin-top:90px}.grand-opening-swing{padding:22px 18px;min-width:0;width:100%}.grand-opening-swing:before{height:90px;top:-90px}.opening-ribbon{font-size:.58rem}}
+@media(prefers-reduced-motion:reduce){.grand-opening-swing{animation:none}}
