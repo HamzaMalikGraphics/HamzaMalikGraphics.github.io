@@ -263,3 +263,14 @@ input,textarea,.order-form select{background:#082f3b!important;color:#fffaf0!imp
 
 /* Opening-day colorful confetti: overlays the banner for five seconds */
 #openingConfetti{position:absolute;top:0;left:0;width:100%;height:360px;z-index:6;pointer-events:none;overflow:hidden}
+
+
+/* Printing product gallery immediately beneath Grand Opening */
+.printing-showcase{padding:38px 6% 24px;max-width:1200px;margin:0 auto;text-align:center}
+.printing-showcase h2{font-size:clamp(1.6rem,4vw,2.5rem);color:#f0d58b;margin-bottom:8px}
+.printing-showcase>p{color:#d1d9d5;margin:0 auto 24px;max-width:800px}
+.printing-showcase-image{position:relative;max-width:1000px;margin:20px auto 28px;border:2px solid #d6ad52;border-radius:20px;overflow:hidden;box-shadow:0 14px 36px #00151d70}
+.printing-showcase-image img{width:100%;height:auto;display:block;aspect-ratio:1200/650;object-fit:cover}
+.printing-showcase-image figcaption{font-size:1rem;letter-spacing:.08em;background:linear-gradient(90deg,#061f29dd,#0d414bdd);color:#f0d58b;text-align:center}
+.machine-image{max-width:900px}
+@media(max-width:600px){.printing-showcase{padding-top:28px}.printing-showcase-image{border-radius:12px}.printing-showcase-image figcaption{font-size:.85rem}}
