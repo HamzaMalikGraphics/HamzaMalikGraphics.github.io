@@ -259,3 +259,7 @@ input,textarea,.order-form select{background:#082f3b!important;color:#fffaf0!imp
 @keyframes openingSwing{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
 @media(max-width:600px){.grand-opening-banner{margin-top:90px}.grand-opening-swing{padding:22px 18px;min-width:0;width:100%}.grand-opening-swing:before{height:90px;top:-90px}.opening-ribbon{font-size:.58rem}}
 @media(prefers-reduced-motion:reduce){.grand-opening-swing{animation:none}}
+
+
+/* Opening-day colorful confetti: overlays the banner for five seconds */
+#openingConfetti{position:absolute;top:0;left:0;width:100%;height:360px;z-index:6;pointer-events:none;overflow:hidden}
