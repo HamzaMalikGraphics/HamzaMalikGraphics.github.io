@@ -238,3 +238,10 @@ input,textarea,.order-form select{background:#082f3b!important;color:#fffaf0!imp
 .resume-entry h4{margin:.25rem 0 .65rem;font-size:1.25rem}
 .resume-company{font-weight:700;margin:.25rem 0 .8rem}
 .resume-duties{color:var(--muted);line-height:1.7}
+
+
+/* Gold professional icons for skills and work-experience headings */
+.section-icon{display:inline-grid;place-items:center;width:38px;height:38px;margin-right:10px;border:1px solid #d6ad52;border-radius:10px;background:linear-gradient(135deg,#164f58,#082f3b);color:#f0d58b;font-size:1.15rem;vertical-align:middle;box-shadow:0 4px 14px #001c2440}
+.resume-role-icon{display:inline-grid;place-items:center;width:27px;height:27px;margin-right:8px;border-radius:8px;background:#d6ad5220;border:1px solid #d6ad5288;color:#f0d58b;font-size:.95rem;vertical-align:middle}
+.resume-entry h4{display:flex;align-items:center;gap:2px}
+.skill-icon{outline:1px solid #d6ad5266;outline-offset:2px}
