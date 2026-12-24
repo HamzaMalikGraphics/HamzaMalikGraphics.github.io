@@ -274,3 +274,13 @@ input,textarea,.order-form select{background:#082f3b!important;color:#fffaf0!imp
 .printing-showcase-image figcaption{font-size:1rem;letter-spacing:.08em;background:linear-gradient(90deg,#061f29dd,#0d414bdd);color:#f0d58b;text-align:center}
 .machine-image{max-width:900px}
 @media(max-width:600px){.printing-showcase{padding-top:28px}.printing-showcase-image{border-radius:12px}.printing-showcase-image figcaption{font-size:.85rem}}
+
+
+/* Grand opening countdown */
+.opening-countdown{max-width:680px;margin:18px auto 14px;padding:14px 20px;text-align:center;border:1px solid rgba(221,181,83,.55);border-radius:16px;background:linear-gradient(135deg,rgba(5,28,35,.96),rgba(12,57,62,.92));box-shadow:0 10px 28px rgba(0,0,0,.25);color:#fff}
+.countdown-label{display:block;font-weight:700;letter-spacing:.18em;font-size:.82rem;color:#e8c56b;margin-bottom:10px}
+.countdown-units{display:flex;justify-content:center;gap:clamp(12px,3vw,28px)}
+.countdown-units div{min-width:55px;display:flex;flex-direction:column;gap:3px}
+.countdown-units strong{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.5rem,4vw,2.4rem);line-height:1;color:#f5d477;text-shadow:0 0 14px rgba(245,212,119,.22)}
+.countdown-units small{font-size:.72rem;color:#f3f4f4;text-transform:uppercase;letter-spacing:.08em}
+@media(max-width:480px){.opening-countdown{margin:12px 12px;padding:12px 8px}.countdown-units{gap:10px}.countdown-units div{min-width:48px}}
