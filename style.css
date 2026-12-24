@@ -285,3 +285,14 @@ input,textarea,.order-form select{background:#082f3b!important;color:#fffaf0!imp
 .countdown-units strong{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.5rem,4vw,2.4rem);line-height:1;color:#f5d477;text-shadow:0 0 14px rgba(245,212,119,.22)}
 .countdown-units small{font-size:.72rem;color:#f3f4f4;text-transform:uppercase;letter-spacing:.08em}
 @media(max-width:480px){.opening-countdown{margin:12px 12px;padding:12px 8px}.countdown-units{gap:10px}.countdown-units div{min-width:48px}}
+
+
+/* User requested classic wide landscape Grand Opening banner and restore larger hero portrait */
+.grand-opening-banner{max-width:1200px;margin:24px auto 0;padding:10px 5%;width:100%}
+.grand-opening-swing{min-height:170px;padding:22px 30px;display:grid;grid-template-columns:1fr;align-content:center;justify-items:center;gap:8px;border-radius:4px;border:2px solid #d6ad52;background:linear-gradient(90deg,#082f3b,#0d414b,#082f3b);box-shadow:0 8px 24px #00151d60}
+.grand-opening-swing strong{font-size:clamp(2rem,6vw,4.2rem);letter-spacing:.04em}
+.opening-crown{font-size:1.2rem}
+.opening-ribbon{font-size:.7rem}
+.photo{width:min(460px,100%);aspect-ratio:1}
+.photo img{object-fit:cover}
+@media(max-width:800px){.photo{width:min(340px,90%)}.grand-opening-swing{min-height:135px;padding:18px 12px}}
