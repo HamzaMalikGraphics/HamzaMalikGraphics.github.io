@@ -21,6 +21,15 @@
 </header>
 
 <canvas id="openingConfetti" aria-hidden="true"></canvas>
+<div class="opening-countdown" id="openingCountdown" aria-label="Countdown to Grand Opening">
+  <span class="countdown-label">GRAND OPENING IN</span>
+  <div class="countdown-units">
+    <div><strong id="countDays">--</strong><small>Days</small></div>
+    <div><strong id="countHours">--</strong><small>Hours</small></div>
+    <div><strong id="countMinutes">--</strong><small>Minutes</small></div>
+    <div><strong id="countSeconds">--</strong><small>Seconds</small></div>
+  </div>
+</div>
 <div class="grand-opening-banner" role="img" aria-label="Grand Opening, 1st January 2027">
   <div class="grand-opening-swing"><span class="opening-crown">✦ ✧ ✦</span><strong>GRAND OPENING</strong><span class="opening-date">1st January 2027</span><span class="opening-ribbon">CELEBRATION &amp; NEW BEGINNING</span></div>
 
@@ -239,6 +248,23 @@
  function init(){pieces=Array.from({length:170},()=>({x:Math.random()*innerWidth,y:-Math.random()*380,w:5+Math.random()*7,h:7+Math.random()*10,v:2+Math.random()*4,drift:(Math.random()-.5)*2.6,rot:Math.random()*6.28,spin:(Math.random()-.5)*.16,color:colors[Math.floor(Math.random()*colors.length)]}))}
  function frame(now){if(!start)start=now;ctx.clearRect(0,0,innerWidth,360);pieces.forEach(p=>{p.y+=p.v;p.x+=p.drift;p.rot+=p.spin;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot);ctx.fillStyle=p.color;ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h);ctx.restore()});if(now-start<duration)raf=requestAnimationFrame(frame);else{ctx.clearRect(0,0,canvas.width,canvas.height);canvas.remove();window.removeEventListener('resize',resize)}}
  resize();init();raf=requestAnimationFrame(frame);window.addEventListener('resize',resize);setTimeout(()=>{if(canvas.isConnected){cancelAnimationFrame(raf);canvas.remove()}},duration+150);
+})();
+</script>
+<script>
+(function(){
+  const target = new Date('2027-01-01T00:00:00+05:00').getTime();
+  function updateOpeningCountdown(){
+    let diff = Math.max(0, target - Date.now());
+    const days = Math.floor(diff / 86400000); diff %= 86400000;
+    const hours = Math.floor(diff / 3600000); diff %= 3600000;
+    const minutes = Math.floor(diff / 60000); diff %= 60000;
+    const seconds = Math.floor(diff / 1000);
+    document.getElementById('countDays').textContent = days;
+    document.getElementById('countHours').textContent = String(hours).padStart(2,'0');
+    document.getElementById('countMinutes').textContent = String(minutes).padStart(2,'0');
+    document.getElementById('countSeconds').textContent = String(seconds).padStart(2,'0');
+  }
+  updateOpeningCountdown(); setInterval(updateOpeningCountdown,1000);
 })();
 </script>
 </body>
