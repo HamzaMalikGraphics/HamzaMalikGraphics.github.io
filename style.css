@@ -227,3 +227,14 @@ input,textarea,.order-form select{background:#082f3b!important;color:#fffaf0!imp
 .logo .brand-mark,.logo .nav-brand-name{position:relative!important;z-index:2!important}
 .hero-name{position:relative!important;isolation:isolate!important}
 .hero-name::before{content:"";position:absolute;z-index:-1;left:0;top:-35px;width:300px;height:150px;background-image:url("images/Bearded%20Man%20in%20Traditional%20Attire%20(1).png");background-size:contain;background-position:center;background-repeat:no-repeat;filter:blur(18px);opacity:.32;pointer-events:none}
+
+
+/* Professional resume timeline */
+.resume-intro{color:var(--muted);margin:0 0 1.5rem;max-width:700px}
+.resume-timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.resume-entry{position:relative;border-left:3px solid var(--gold,#d4af37);padding:1.5rem;transition:transform .25s,box-shadow .25s}
+.resume-entry:hover{transform:translateY(-5px);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.resume-entry small{display:inline-block;color:var(--gold,#d4af37);font-weight:700;letter-spacing:.04em;margin-bottom:.6rem}
+.resume-entry h4{margin:.25rem 0 .65rem;font-size:1.25rem}
+.resume-company{font-weight:700;margin:.25rem 0 .8rem}
+.resume-duties{color:var(--muted);line-height:1.7}
